@@ -197,7 +197,7 @@ $_['help_session_expire']            = 'Setează durata de viață a sesiunii PH
 $_['help_shared']                    = 'Încearcă să partajeze cookie-ul de sesiune între magazine astfel încât coșul poate fi trecut între diferite domenii.';
 $_['help_robots']                    = 'O listă de roboți de căutare cu care sesiunile comune nu vor fi folosite. Utilizează o nouă linie pentru fiecare robot de căutare.';
 $_['help_seo_url']                   = 'Pentru a utiliza URL-uri SEO, modulul apache mod-rewrite trebuie să fie instalat și trebuie să redenumești fișierul htaccess.txt în .htaccess.';
-$_['help_file_max_size']             = 'Dimensiunea maximă a fișierului care poate fi încărcată. Introdu ca Megaoctet.';
+$_['help_file_max_size']             = 'Dimensiunea maximă a fișierului care poate fi încărcat. Introdu valoarea în bytes (ex: 1048576 = 1MB)';
 $_['help_file_ext_allowed']          = 'Adaugă ce extensii de fișiere pot fi încărcate. Utilizează o nouă linie pentru fiecare valoare.';
 $_['help_file_mime_allowed']         = 'Adaugă ce tipuri de fișiere mime pot fi încărcate. Utilizează o nouă linie pentru fiecare valoare.';
 $_['help_maintenance']               = 'Împiedică clienții să acceseze magazinul. În schimb vor vedea un mesaj de mentenanță. Dacă te-ai autentificat ca administrator, vei putea accesa magazinul în mod normal.';
