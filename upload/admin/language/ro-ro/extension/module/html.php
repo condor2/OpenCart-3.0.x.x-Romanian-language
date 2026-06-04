@@ -1,6 +1,6 @@
 <?php
 // Heading
-$_['heading_title']     = 'Conţinut HTML';
+$_['heading_title']     = 'Conținut HTML';
 
 // Text
 $_['text_extension']    = 'Extensii';

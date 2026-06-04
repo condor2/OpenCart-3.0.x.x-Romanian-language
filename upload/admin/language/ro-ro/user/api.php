@@ -28,4 +28,4 @@ $_['entry_ip']             = 'IP';
 $_['error_permission']     = 'Avertizare: Nu ai permisiunea de a modifica API-urile!';
 $_['error_username']       = 'Utilizatorul API trebuie să aibă între 3 și 20 de caractere!';
 $_['error_key']            = 'Cheia API trebuie să aibă între 64 și 256 de caractere!';
-$_['error_ip']             = 'Trebuie să ai cel puțin un IP adaugat în lista de permisiuni!';
+$_['error_ip']             = 'Trebuie să ai cel puțin un IP adăugat în lista de permisiuni!';

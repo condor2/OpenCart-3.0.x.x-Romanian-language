@@ -128,7 +128,7 @@ $_['entry_date_modified']        = 'Data Modificării';
 $_['help_override']              = 'Dacă această comandă este blocată de un filtru anti-fraudă, prin selectarea acestei opțiuni vei ignora filtrul anti-fraudă și vei putea modifica statusul comenzii.';
 
 // Error
-$_['error_warning']              = 'Avertizare: Verifica formularul pentru erori!';
+$_['error_warning']              = 'Avertizare: Verifică formularul pentru erori!';
 $_['error_permission']           = 'Avertizare: Nu ai permisiunea de a modifica comenzile!';
 $_['error_action']               = 'Avertizare: Această acțiune nu a putut fi finalizată!';
 $_['error_filetype']             = 'Tip fișier invalid!';

@@ -15,6 +15,6 @@ $_['entry_password'] = 'Parolă';
 $_['button_login']   = 'Autentificare';
 
 // Error
-$_['error_login']    = 'Utilizatorul şi/sau Parola nu se potrivesc.';
+$_['error_login']    = 'Utilizatorul și/sau Parola nu se potrivesc.';
 $_['error_token']    = 'Jeton sesiune invalid. Autentifică-te din nou.';
 $_['error_attempts'] = 'Avertizare: Contul tău a depășit numărul permis de încercări de autentificare. Încearcă din nou peste 1 oră sau resetează parola.';

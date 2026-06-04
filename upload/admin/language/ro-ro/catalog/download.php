@@ -7,7 +7,7 @@ $_['text_success']      = 'Succes: Ai modificat download-urile!';
 $_['text_list']         = 'Listă Download-uri';
 $_['text_add']          = 'Adăugare Download';
 $_['text_edit']         = 'Editare Download';
-$_['text_upload']       = 'Fişierul tău a fost încărcat cu succes!';
+$_['text_upload']       = 'Fișierul tău a fost încărcat cu succes!';
 $_['text_report']       = 'Raport';
 
 // Column
@@ -25,8 +25,8 @@ $_['entry_filename']    = 'Nume fișier';
 $_['entry_mask']        = 'Mască';
 
 // Help
-$_['help_filename']     = 'Poţi încărca folosind butonul Încarcă, sau utilizează FTP pentru a încărca în folderul Download, apoi introdu detaliile mai jos.';
-$_['help_mask']         = 'Este recomandat ca numele fişierului şi masca să fie diferite pentru a bloca accesul prin link direct la download-uri.';
+$_['help_filename']     = 'Poți încărca folosind butonul Încarcă, sau utilizează FTP pentru a încărca în folderul Download, apoi introdu detaliile mai jos.';
+$_['help_mask']         = 'Este recomandat ca numele fișierului și masca să fie diferite pentru a bloca accesul prin link direct la download-uri.';
 
 // Error
 $_['error_warning']     = 'Avertizare: Verifică formularul pentru erori!';

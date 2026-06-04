@@ -11,8 +11,8 @@ $_['text_remove']         = 'Șterge';
 $_['text_route']          = 'Selectează magazinul și rutele care vor fi folosite cu acest layout';
 $_['text_module']         = 'Alege poziția modulelor';
 $_['text_default']        = 'Implicit';
-$_['text_content_top']    = 'Conţinutul de Sus';
-$_['text_content_bottom'] = 'Conţinutul de Jos';
+$_['text_content_top']    = 'Conținutul de Sus';
+$_['text_content_bottom'] = 'Conținutul de Jos';
 $_['text_column_left']    = 'Coloana din Stânga';
 $_['text_column_right']   = 'Coloana din Dreapta';
 

@@ -1,6 +1,6 @@
 <?php
 // Heading
-$_['heading_title']      = 'Informaţii cont';
+$_['heading_title']      = 'Informații cont';
 
 // Text
 $_['text_account']       = 'Cont';

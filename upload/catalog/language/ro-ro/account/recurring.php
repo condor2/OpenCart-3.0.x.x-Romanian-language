@@ -1,6 +1,6 @@
 <?php
 // Heading
-$_['heading_title']                        = 'Plăţi periodice (abonamente)';
+$_['heading_title']                        = 'Plăți periodice (abonamente)';
 
 // Text
 $_['text_account']                         = 'Cont';

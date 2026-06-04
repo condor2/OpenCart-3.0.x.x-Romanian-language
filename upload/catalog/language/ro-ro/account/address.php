@@ -26,7 +26,7 @@ $_['entry_zone']         = 'Județ';
 $_['entry_default']      = 'Adresa implicită';
 
 // Error
-$_['error_delete']       = 'Avertizare: Trebuie să aveți cel puţin o adresă!';
+$_['error_delete']       = 'Avertizare: Trebuie să aveți cel puțin o adresă!';
 $_['error_default']      = 'Avertizare: Nu puteți șterge adresa implicită!';
 $_['error_firstname']    = 'Prenumele trebuie să aibă între 1 și 32 de caractere!';
 $_['error_lastname']     = 'Numele trebuie să aibă între 1 și 32 de caractere!';

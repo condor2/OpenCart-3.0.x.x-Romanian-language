@@ -8,7 +8,7 @@ $_['text_directory']   = 'Succes: Folderul a fost creat!';
 $_['text_delete']      = 'Succes: Fișierul sau folderul a fost șters!';
 
 // Entry
-$_['entry_search']     = 'Căutare..';
+$_['entry_search']     = 'Căutare...';
 $_['entry_folder']     = 'Nume Folder';
 
 // Error

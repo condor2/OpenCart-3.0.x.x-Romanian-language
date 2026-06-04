@@ -4,13 +4,13 @@ $_['heading_title']      = 'Returnări produs';
 
 // Text
 $_['text_account']       = 'Cont';
-$_['text_return']        = 'Informaţii returnare';
+$_['text_return']        = 'Informații returnare';
 $_['text_return_detail'] = 'Detalii returnare';
 $_['text_description']   = 'Completați formularul de mai jos pentru a solicita un număr RMA.';
 $_['text_order']         = 'Informații comandă';
 $_['text_product']       = 'Informații produs';
 $_['text_reason']        = 'Motivul returnării';
-$_['text_message']       = '<p>Vă mulțumim că ați trimis solicitarea de returnare. Solicitarea dvs. a fost trimisă către departamentul nostru pentru procesare.</p><p> Veți fi notificat prin e-mail cu privire la statusul cererii de retunare.</p>';
+$_['text_message']       = '<p>Vă mulțumim că ați trimis solicitarea de returnare. Solicitarea dvs. a fost trimisă către departamentul nostru pentru procesare.</p><p> Veți fi notificat prin e-mail cu privire la statusul cererii de returnare.</p>';
 $_['text_return_id']     = 'ID Returnare:';
 $_['text_order_id']      = 'ID Comandă:';
 $_['text_date_ordered']  = 'Data Comenzii:';

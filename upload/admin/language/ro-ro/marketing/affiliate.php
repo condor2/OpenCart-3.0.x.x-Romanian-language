@@ -35,7 +35,7 @@ $_['column_date_added']         = 'Data Adăugării';
 $_['column_comment']            = 'Comentarii';
 $_['column_description']        = 'Descriere';
 $_['column_amount']             = 'Sumă';
-$_['column_action']             = 'Acţiune';
+$_['column_action']             = 'Acțiune';
 
 // Entry
 $_['entry_customer']            = 'Client';
