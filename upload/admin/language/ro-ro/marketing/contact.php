@@ -1,6 +1,6 @@
 <?php
 // Heading
-$_['heading_title']        = 'E-Mail';
+$_['heading_title']        = 'E-mail';
 
 // Text
 $_['text_mail']            = 'Trimite e-mail clienților';
@@ -31,7 +31,7 @@ $_['help_affiliate']       = '(Completare automată)';
 $_['help_product']         = 'Trimite numai clienților care au comandat produsele din lista de mai sus. (Completare automată)';
 
 // Error
-$_['error_permission']     = 'Avertizare: Nu ai permisiunea de a trimite e-mail-urile!';
+$_['error_permission']     = 'Avertizare: Nu ai permisiunea de a trimite e-mailurile!';
 $_['error_subject']        = 'Subiectul este obligatoriu!';
 $_['error_message']        = 'Mesajul este obligatoriu!';
 $_['error_email']          = 'Adresa de e-mail este obligatorie!';

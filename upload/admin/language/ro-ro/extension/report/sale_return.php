@@ -23,8 +23,8 @@ $_['entry_date_start']    = 'Data Începerii';
 $_['entry_date_end']      = 'Data Încheierii';
 $_['entry_group']         = 'Grupează după';
 $_['entry_return_status'] = 'Status Returnare';
-$_['entry_status']        = 'Status';
-$_['entry_sort_order']    = 'Ordine Sortare';
+$_['entry_status']        = 'Stare';
+$_['entry_sort_order']    = 'Ordine de sortare';
 
 // Error
 $_['error_permission']    = 'Avertizare: Nu ai permisiunea de a modifica raportul Returnări!';

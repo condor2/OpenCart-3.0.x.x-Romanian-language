@@ -20,5 +20,5 @@ $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica statusuril
 $_['error_name']       = 'Numele statusului trebuie să aibă între 3 și 32 de caractere!';
 $_['error_default']    = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit ca status implicit al comenzilor!';
 $_['error_download']   = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit ca status implicit pentru descărcări!';
-$_['error_store']      = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit la %s magazine!';
-$_['error_order']      = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit la %s comenzi!';
+$_['error_store']      = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit unui număr de %s magazine!';
+$_['error_order']      = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit unui număr de %s comenzi!';

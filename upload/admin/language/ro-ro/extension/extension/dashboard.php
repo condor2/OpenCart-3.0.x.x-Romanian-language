@@ -8,8 +8,8 @@ $_['text_success']      = 'Succes: Ai modificat panourile!';
 // Column
 $_['column_name']       = 'Nume Panou';
 $_['column_width']      = 'Lățime';
-$_['column_status']     = 'Status';
-$_['column_sort_order'] = 'Ordine Sortare';
+$_['column_status']     = 'Stare';
+$_['column_sort_order'] = 'Ordine de sortare';
 $_['column_action']     = 'Acțiune';
 
 // Error

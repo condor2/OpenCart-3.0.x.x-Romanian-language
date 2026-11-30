@@ -13,7 +13,7 @@ $_['text_filter']       = 'Filtru';
 $_['column_product']    = 'Produs';
 $_['column_author']     = 'Autor';
 $_['column_rating']     = 'Notă';
-$_['column_status']     = 'Status';
+$_['column_status']     = 'Stare';
 $_['column_date_added'] = 'Data Adăugării';
 $_['column_action']     = 'Acțiune';
 
@@ -21,7 +21,7 @@ $_['column_action']     = 'Acțiune';
 $_['entry_product']     = 'Produs';
 $_['entry_author']      = 'Autor';
 $_['entry_rating']      = 'Notă';
-$_['entry_status']      = 'Status';
+$_['entry_status']      = 'Stare';
 $_['entry_text']        = 'Text';
 $_['entry_date_added']  = 'Data Adăugării';
 

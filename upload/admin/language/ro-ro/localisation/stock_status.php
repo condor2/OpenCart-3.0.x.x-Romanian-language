@@ -18,4 +18,4 @@ $_['entry_name']       = 'Nume Status';
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica statusurile stocului!';
 $_['error_name']       = 'Numele statusului trebuie să aibă între 3 și 32 de caractere!';
-$_['error_product']    = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit la %s produse!';
+$_['error_product']    = 'Avertizare: Acest status nu poate fi șters deoarece în prezent este atribuit unui număr de %s produse!';

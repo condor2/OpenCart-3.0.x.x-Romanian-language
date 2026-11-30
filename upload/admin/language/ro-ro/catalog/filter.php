@@ -12,13 +12,13 @@ $_['text_value']        = 'Valori Filtru';
 
 // Column
 $_['column_group']      = 'Grup Filtre';
-$_['column_sort_order'] = 'Ordine Sortare';
+$_['column_sort_order'] = 'Ordine de sortare';
 $_['column_action']     = 'Acțiune';
 
 // Entry
 $_['entry_group']       = 'Nume Grup filtre';
 $_['entry_name']        = 'Nume Filtru';
-$_['entry_sort_order']  = 'Ordine Sortare';
+$_['entry_sort_order']  = 'Ordine de sortare';
 
 // Error
 $_['error_warning']     = 'Avertizare: Verifică formularul pentru erori!';

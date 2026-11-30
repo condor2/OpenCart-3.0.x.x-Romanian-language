@@ -11,7 +11,7 @@ $_['text_authorization']			 = 'Authorization';
 $_['text_sale']						 = 'Sale'; 
 
 // Entry
-$_['entry_email']					 = 'E-Mail';
+$_['entry_email']					 = 'E-mail';
 $_['entry_test']					 = 'Sandbox Mode';
 $_['entry_transaction']				 = 'Transaction Method';
 $_['entry_debug']					 = 'Debug Mode';
@@ -27,7 +27,7 @@ $_['entry_refunded_status']			 = 'Refunded Status';
 $_['entry_reversed_status']			 = 'Reversed Status';
 $_['entry_voided_status']			 = 'Voided Status';
 $_['entry_geo_zone']				 = 'Geo Zone';
-$_['entry_status']					 = 'Status';
+$_['entry_status']					 = 'Stare';
 $_['entry_sort_order']				 = 'Sort Order';
 
 // Tab

@@ -10,7 +10,7 @@ $_['text_edit']             = 'Editare utilizator';
 
 // Column
 $_['column_username']       = 'Utilizator';
-$_['column_status']         = 'Status';
+$_['column_status']         = 'Stare';
 $_['column_date_added']     = 'Data Adăugării';
 $_['column_action']         = 'Acțiune';
 
@@ -21,9 +21,9 @@ $_['entry_password']        = 'Parolă';
 $_['entry_confirm']         = 'Confirmă parola';
 $_['entry_firstname']       = 'Prenume';
 $_['entry_lastname']        = 'Nume';
-$_['entry_email']           = 'E-Mail';
+$_['entry_email']           = 'E-mail';
 $_['entry_image']           = 'Imagine';
-$_['entry_status']          = 'Status';
+$_['entry_status']          = 'Stare';
 
 // Error
 $_['error_permission']      = 'Avertizare: Nu ai permisiunea de a modifica utilizatorii!';

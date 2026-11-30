@@ -1,6 +1,6 @@
 <?php
 // Heading
-$_['heading_title']      = 'Informații cont';
+$_['heading_title']      = 'Informații despre cont';
 
 // Text
 $_['text_account']       = 'Cont';
@@ -11,13 +11,13 @@ $_['text_success']       = 'Succes: Contul dvs. a fost actualizat cu succes.';
 // Entry
 $_['entry_firstname']    = 'Prenume';
 $_['entry_lastname']     = 'Nume';
-$_['entry_email']        = 'E-Mail:';
+$_['entry_email']        = 'E-mail:';
 $_['entry_telephone']    = 'Telefon';
 
 // Error
 $_['error_exists']       = 'Avertizare: Pe această adresă de e-mail există deja un cont!';
 $_['error_firstname']    = 'Prenumele trebuie să aibă între 1 și 32 de caractere!';
-$_['error_lastname']     = 'Numele trebuie să aibă între 1 și 32 de carcatere!';
+$_['error_lastname']     = 'Numele trebuie să aibă între 1 și 32 de caractere!';
 $_['error_email']        = 'Adresa de e-mail nu pare a fi validă!';
 $_['error_telephone']    = 'Telefonul trebuie să aibă între 3 și 32 de caractere!';
 $_['error_custom_field'] = '%s este obligatoriu!';

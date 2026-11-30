@@ -18,4 +18,4 @@ $_['entry_name']       = 'Nume Acțiune de returnare';
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica acțiunile de returnare!';
 $_['error_name']       = 'Numele acțiunii de returnare trebuie să aibă între 3 și 64 de caractere!';
-$_['error_return']     = 'Avertizare: Această acțiune de returnare nu poate fi ștearsă, deorece în prezent este atribuită la %s produse returnate!';
+$_['error_return']     = 'Avertizare: Această acțiune de returnare nu poate fi ștearsă, deoarece în prezent este atribuită unui număr de %s produse returnate!';

@@ -10,7 +10,7 @@ $_['text_default']     = 'Implicit';
 
 // Entry
 $_['entry_code']       = 'Cod Google Analytics';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica extensia Google Analytics!';

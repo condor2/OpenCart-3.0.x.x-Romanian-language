@@ -4,7 +4,7 @@ $_['heading_title']  = 'Schimbare parolă';
 
 // Text
 $_['text_account']   = 'Cont';
-$_['text_password']  = 'Parola dvs';
+$_['text_password']  = 'Parola dvs.';
 $_['text_success']   = 'Succes: Parola dvs. a fost actualizată cu succes.';
 
 // Entry

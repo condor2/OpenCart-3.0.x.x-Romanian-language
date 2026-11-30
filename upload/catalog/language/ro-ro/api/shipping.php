@@ -4,9 +4,9 @@ $_['text_address']       = 'Succes: Adresa de livrare a fost setată!';
 $_['text_method']        = 'Succes: Metoda de livrare a fost setată!';
 
 // Error
-$_['error_permission']   = 'Avertizare: Nu ai permisiunea de a modifica API-ul!';
+$_['error_permission']   = 'Avertizare: Nu aveți permisiunea de a modifica API-ul!';
 $_['error_firstname']    = 'Prenumele trebuie să aibă între 1 și 32 de caractere!';
-$_['error_lastname']     = 'Numele trebuie să aibă între 1 și 32 caractere!';
+$_['error_lastname']     = 'Numele trebuie să aibă între 1 și 32 de caractere!';
 $_['error_address_1']    = 'Adresa 1 trebuie să aibă între 3 și 128 de caractere!';
 $_['error_city']         = 'Orașul trebuie să aibă între 3 și 128 de caractere!';
 $_['error_postcode']     = 'Codul poștal trebuie să aibă între 2 și 10 caractere pentru această țară!';

@@ -11,7 +11,7 @@ $_['text_signup']      = 'Accesează pagina <a href="https://www.google.com/reca
 // Entry
 $_['entry_key']        = 'Cheia site-ului';
 $_['entry_secret']     = 'Cheia secretă';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica extensia Google reCAPTCHA!';

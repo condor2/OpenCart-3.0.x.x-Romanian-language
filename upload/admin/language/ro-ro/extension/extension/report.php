@@ -7,8 +7,8 @@ $_['text_success']      = 'Succes: Ai modificat rapoartele!';
 
 // Column
 $_['column_name']       = 'Nume';
-$_['column_status']     = 'Status';
-$_['column_sort_order'] = 'Ordine Sortare';
+$_['column_status']     = 'Stare';
+$_['column_sort_order'] = 'Ordine de sortare';
 $_['column_action']     = 'Acțiune';
 
 // Error

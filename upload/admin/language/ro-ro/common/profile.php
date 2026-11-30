@@ -12,7 +12,7 @@ $_['entry_password']        = 'Parolă';
 $_['entry_confirm']         = 'Confirmă parola';
 $_['entry_firstname']       = 'Prenume';
 $_['entry_lastname']        = 'Nume';
-$_['entry_email']           = 'E-Mail';
+$_['entry_email']           = 'E-mail';
 $_['entry_image']           = 'Imagine';
 
 // Error

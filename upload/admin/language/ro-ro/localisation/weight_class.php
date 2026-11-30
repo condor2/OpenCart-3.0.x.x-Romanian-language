@@ -26,5 +26,5 @@ $_['help_value']       = 'Valoarea clasei de greutate implicite în unitatea de 
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica clasele de greutate!';
 $_['error_title']      = 'Titlul clasei de greutate trebuie să aibă între 3 și 32 de caractere!';
 $_['error_unit']       = 'Unitatea de măsură trebuie să aibă între 1 și 4 caractere!';
-$_['error_default']    = 'Avertizare: Această clasă de greutate nu poate fi ștearsă deoarece este în prezent atribuită ca și clasă implicită a magazinului!';
-$_['error_product']    = 'Avertizare: Această clasă de greutate nu poate fi ștearsă deoreace este în prezent atribuită la %s produse!';
+$_['error_default']    = 'Avertizare: Această clasă de greutate nu poate fi ștearsă deoarece este în prezent atribuită ca clasă implicită a magazinului!';
+$_['error_product']    = 'Avertizare: Această clasă de greutate nu poate fi ștearsă deoarece este în prezent atribuită unui număr de %s produse!';

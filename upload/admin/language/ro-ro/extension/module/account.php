@@ -8,7 +8,7 @@ $_['text_success']     = 'Succes: Ai modificat modulul Cont!';
 $_['text_edit']        = 'Editare modul Cont';
 
 // Entry
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica modulul Cont!';

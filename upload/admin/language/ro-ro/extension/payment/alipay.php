@@ -18,7 +18,7 @@ $_['entry_test']                     = 'Test mode';
 $_['entry_total']                    = 'Total';
 $_['entry_order_status']             = 'Completed Status';
 $_['entry_geo_zone']                 = 'Geo Zone';
-$_['entry_status']                   = 'Status';
+$_['entry_status']                   = 'Stare';
 $_['entry_sort_order']               = 'Sort Order';
 
 // Help

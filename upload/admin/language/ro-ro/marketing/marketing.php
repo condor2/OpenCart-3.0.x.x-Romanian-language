@@ -12,7 +12,7 @@ $_['text_filter']       = 'Filtru';
 // Column
 $_['column_name']       = 'Nume campanie';
 $_['column_code']       = 'Cod';
-$_['column_clicks']     = 'Click-uri';
+$_['column_clicks']     = 'Clicuri';
 $_['column_orders']     = 'Comenzi';
 $_['column_date_added'] = 'Data Adăugării';
 $_['column_action']     = 'Acțiune';

@@ -14,7 +14,7 @@ $_['text_message']  = '<p>A apărut o problemă la procesarea plății și coman
   <li>Verificare eșuată</li>
 </ul>
 
-<p>Vă rugăm încercați să comandați din nou utilizând o altă metodă de plată.</p>
+<p>Vă rugăm să încercați să comandați din nou utilizând o altă metodă de plată.</p>
 
-<p>Dacă problema persistă vă rugăm să ne <a href="%s">contactați</a> cu detaliile comenzii pe care doriți să o plasați.</p>
+<p>Dacă problema persistă, vă rugăm să ne <a href="%s">contactați</a> cu detaliile comenzii pe care doriți să o plasați.</p>
 ';

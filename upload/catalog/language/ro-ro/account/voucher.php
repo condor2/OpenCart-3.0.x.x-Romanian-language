@@ -5,7 +5,7 @@ $_['heading_title']    = 'Achiziționați un voucher cadou';
 // Text
 $_['text_account']     = 'Cont';
 $_['text_voucher']     = 'Voucher cadou';
-$_['text_description'] = 'Acest voucher cadou va fi trimis prin e-mail destinatarului după ce comanda dvs. a fost plătită.';
+$_['text_description'] = 'Acest voucher cadou va fi trimis prin e-mail destinatarului după ce comanda dvs. va fi plătită.';
 $_['text_agree']       = 'Am înțeles că voucherele cadou nu sunt rambursabile';
 $_['text_message']     = '<p>Vă mulțumim că ați achiziționat un voucher cadou! După ce ați finalizat comanda, destinatarul voucherului cadou va primi un e-mail cu detalii despre cum poate valorifica voucherul cadou.</p>';
 $_['text_for']         = '%s Voucher cadou pentru %s';
@@ -14,7 +14,7 @@ $_['text_for']         = '%s Voucher cadou pentru %s';
 $_['entry_to_name']    = 'Nume destinatar';
 $_['entry_to_email']   = 'E-mail destinatar';
 $_['entry_from_name']  = 'Numele dvs.';
-$_['entry_from_email'] = 'Email-ul dvs.';
+$_['entry_from_email'] = 'Adresa dvs. de e-mail';
 $_['entry_theme']      = 'Tema voucherului cadou';
 $_['entry_message']    = 'Mesaj';
 $_['entry_amount']     = 'Valoare';

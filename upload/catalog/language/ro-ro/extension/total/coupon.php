@@ -11,5 +11,5 @@ $_['text_remove']   = 'Succes: Cuponul de discount a fost șters!';
 $_['entry_coupon']  = 'Introduceți cuponul aici';
 
 // Error
-$_['error_coupon']  = 'Avertizare: Cuponul de discount este fie invalid, a expirat, sau a atins limita de utilizare!';
+$_['error_coupon']  = 'Avertizare: Cuponul de reducere este invalid, a expirat sau a atins limita de utilizare!';
 $_['error_empty']   = 'Avertizare: Vă rugăm să introduceți un cod de cupon!';

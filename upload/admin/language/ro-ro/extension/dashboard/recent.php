@@ -10,15 +10,15 @@ $_['text_edit']         = 'Editare panou Comenzi recente';
 // Column
 $_['column_order_id']   = 'ID Comandă';
 $_['column_customer']   = 'Client';
-$_['column_status']     = 'Status';
+$_['column_status']     = 'Stare';
 $_['column_total']      = 'Total';
 $_['column_date_added'] = 'Data Adăugării';
 $_['column_action']     = 'Acțiune';
 
 
 // Entry
-$_['entry_status']      = 'Status';
-$_['entry_sort_order']  = 'Ordine Sortare';
+$_['entry_status']      = 'Stare';
+$_['entry_sort_order']  = 'Ordine de sortare';
 $_['entry_width']       = 'Lățime';
 
 // Error

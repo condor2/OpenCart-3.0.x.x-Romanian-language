@@ -18,5 +18,5 @@ $_['entry_password']               = 'Parola';
 
 // Error
 $_['error_login']                  = 'Avertizare: Datele de autentificare sunt greșite.';
-$_['error_attempts']               = 'Avertizare: Contul dvs. a depășit numărul permis de încercări de autentificare. Vă rugăm să încercați din nou în 1 oră.';
+$_['error_attempts']               = 'Avertizare: Contul dvs. a depășit numărul permis de încercări de autentificare. Vă rugăm să încercați din nou peste o oră.';
 $_['error_approved']               = 'Avertizare: Contul dvs. necesită aprobare înainte de a vă putea autentifica.';

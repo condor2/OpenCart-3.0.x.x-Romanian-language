@@ -14,7 +14,7 @@ $_['text_layouts']     = 'After enabling the module, use the layout manager to a
 $_['text_layout_link'] = 'Click here to access layouts page';
 
 // Entry
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Warning: You do not have permission to modify PayPal (Powered by Braintree) Button module!';

@@ -32,7 +32,7 @@ $_['column_price']             			= 'Unit Price';
 $_['column_total']             			= 'Total';
 
 // Entry
-$_['entry_email']                    	= 'E-Mail';
+$_['entry_email']                    	= 'E-mail';
 $_['entry_firstname']                	= 'First Name';
 $_['entry_lastname']                 	= 'Last Name';
 $_['entry_telephone']               	= 'Telephone';

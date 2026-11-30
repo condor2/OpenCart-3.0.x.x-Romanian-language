@@ -4,7 +4,7 @@ $_['heading_title'] = 'Folosiți puncte de recompensă (%s disponibile)';
 
 // Text
 $_['text_reward']   = 'Puncte de recompensă (%s)';
-$_['text_order_id'] = 'ID Comandă: #%s';
+$_['text_order_id'] = 'ID comandă: #%s';
 $_['text_success']  = 'Succes: Punctele de recompensă au fost aplicate!';
 
 // Entry

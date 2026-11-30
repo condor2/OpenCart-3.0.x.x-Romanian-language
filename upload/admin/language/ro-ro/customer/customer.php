@@ -40,10 +40,10 @@ $_['tab_ip']                    = 'Adrese IP';
 
 // Column
 $_['column_name']               = 'Nume client';
-$_['column_email']              = 'E-Mail';
+$_['column_email']              = 'E-mail';
 $_['column_customer_group']     = 'Grup client';
 $_['entry_store']               = 'Magazin';
-$_['column_status']             = 'Status';
+$_['column_status']             = 'Stare';
 $_['column_date_added']         = 'Data adăugării';
 $_['column_comment']            = 'Comentariu';
 $_['column_description']        = 'Descriere';
@@ -52,27 +52,27 @@ $_['column_points']             = 'Puncte';
 $_['column_ip']                 = 'IP';
 $_['column_account']        	= 'Conturi';
 $_['column_store']          	= 'Magazin';
-$_['column_country']        	= 'Țara';
+$_['column_country']        	= 'Țară';
 $_['column_action']             = 'Acțiune';
 
 // Entry
 $_['entry_customer_group']      = 'Grupul de client';
 $_['entry_firstname']           = 'Prenume';
 $_['entry_lastname']            = 'Nume';
-$_['entry_email']               = 'E-Mail';
+$_['entry_email']               = 'E-mail';
 $_['entry_telephone']           = 'Telefon';
 $_['entry_newsletter']          = 'Newsletter';
-$_['entry_status']              = 'Status';
+$_['entry_status']              = 'Stare';
 $_['entry_approved']            = 'Aprobat';
 $_['entry_safe']                = 'Sigur';
 $_['entry_password']            = 'Parolă';
 $_['entry_confirm']             = 'Confirmă parola';
-$_['entry_company']             = 'Denumire Firmă';
+$_['entry_company']             = 'Denumire firmă';
 $_['entry_address_1']           = 'Adresa 1';
 $_['entry_address_2']           = 'Adresa 2';
 $_['entry_city']                = 'Oraș';
 $_['entry_postcode']            = 'Cod poștal';
-$_['entry_country']             = 'Țara';
+$_['entry_country']             = 'Țară';
 $_['entry_zone']                = 'Județ';
 $_['entry_default']             = 'Adresa implicită';
 $_['entry_tracking']            = 'Cod de urmărire';

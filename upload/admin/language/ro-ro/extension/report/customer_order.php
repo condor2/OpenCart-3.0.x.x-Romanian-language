@@ -13,7 +13,7 @@ $_['text_all_status']       = 'Toate statusurile';
 $_['column_customer']       = 'Nume Client';
 $_['column_email']          = 'E-mail';
 $_['column_customer_group'] = 'Grup client';
-$_['column_status']         = 'Status';
+$_['column_status']         = 'Stare';
 $_['column_orders']         = 'Nr. comenzi';
 $_['column_products']       = 'Nr. produse';
 $_['column_total']          = 'Total';
@@ -24,8 +24,8 @@ $_['entry_date_start']      = 'Data Începerii';
 $_['entry_date_end']        = 'Data Încheierii';
 $_['entry_customer']        = 'Client';
 $_['entry_order_status']    = 'Status Comandă';
-$_['entry_status']          = 'Status';
-$_['entry_sort_order']      = 'Ordine Sortare';
+$_['entry_status']          = 'Stare';
+$_['entry_sort_order']      = 'Ordine de sortare';
 
 // Error
 $_['error_permission']      = 'Avertizare: Nu ai permisiunea de a modifica raportul Comenzi clienți!';

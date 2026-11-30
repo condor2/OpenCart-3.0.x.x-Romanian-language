@@ -8,7 +8,7 @@ $_['text_success']     = 'Succes: Ai modificat feed-ul Sitemap Google!';
 $_['text_edit']        = 'Editare Sitemap Google';
 
 // Entry
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 $_['entry_data_feed']  = 'URL Feed';
 
 // Error

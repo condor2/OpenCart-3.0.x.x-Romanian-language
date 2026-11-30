@@ -18,4 +18,4 @@ $_['entry_name']       = 'Nume Motiv de Returnare';
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica motivele de returnare!';
 $_['error_name']       = 'Numele motivului de returnare trebuie să aibă între 3 și 128 de caractere!';
-$_['error_return']     = 'Avertizare: Acest motiv de reurnare nu poate fi șters, deoarece în prezent este atribuit la %s produse returnate!';
+$_['error_return']     = 'Avertizare: Acest motiv de returnare nu poate fi șters, deoarece în prezent este atribuit unui număr de %s produse returnate!';

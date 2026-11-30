@@ -7,7 +7,7 @@ $_['text_success']     = 'Succes: Ai modificat feed-urile!';
 
 // Column
 $_['column_name']      = 'Nume Feed';
-$_['column_status']    = 'Status';
+$_['column_status']    = 'Stare';
 $_['column_action']    = 'Acțiune';
 
 // Error

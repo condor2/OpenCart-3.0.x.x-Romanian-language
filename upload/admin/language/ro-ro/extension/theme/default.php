@@ -12,7 +12,7 @@ $_['text_image']                       = 'Imagini';
 
 // Entry
 $_['entry_directory']                  = 'Director Temă';
-$_['entry_status']                     = 'Status';
+$_['entry_status']                     = 'Stare';
 $_['entry_product_limit']              = 'Elemente implicite pe pagină';
 $_['entry_product_description_length'] = 'List Description Limit';
 $_['entry_image_category']             = 'Dimensiune imagine Categorie (L x Î)';

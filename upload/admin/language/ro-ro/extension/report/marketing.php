@@ -12,7 +12,7 @@ $_['text_all_status']    = 'Toate statusurile';
 // Column
 $_['column_campaign']    = 'Nume Campanie';
 $_['column_code']        = 'Cod';
-$_['column_clicks']      = 'Click-uri';
+$_['column_clicks']      = 'Clicuri';
 $_['column_orders']      = 'Nr. Comenzi';
 $_['column_total']       = 'Total';
 
@@ -20,8 +20,8 @@ $_['column_total']       = 'Total';
 $_['entry_date_start']   = 'Data Începerii';
 $_['entry_date_end']     = 'Data Încheierii';
 $_['entry_order_status'] = 'Status Comandă';
-$_['entry_status']       = 'Status';
-$_['entry_sort_order']   = 'Ordine Sortare';
+$_['entry_status']       = 'Stare';
+$_['entry_sort_order']   = 'Ordine de sortare';
 
 // Error
 $_['error_permission']   = 'Avertizare: Nu ai persiunea de a modifica raportul Marketing!';

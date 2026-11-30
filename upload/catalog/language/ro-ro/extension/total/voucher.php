@@ -10,5 +10,5 @@ $_['text_success']  = 'Succes: Voucherul cadou a fost aplicat!';
 $_['entry_voucher'] = 'Introduceți aici codul voucherului';
 
 // Error
-$_['error_voucher'] = 'Avertizare: Voucherul cadou este fie invalid sau a fost folosit!';
+$_['error_voucher'] = 'Avertizare: Voucherul cadou este invalid sau a fost folosit!';
 $_['error_empty']   = 'Avertizare: Vă rugăm să introduceți un cod de voucher cadou!';

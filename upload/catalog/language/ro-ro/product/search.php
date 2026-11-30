@@ -5,7 +5,7 @@ $_['heading_tag']       = 'Etichetă - ';
 
 // Text
 $_['text_search']       = 'Produse care îndeplinesc criteriile de căutare';
-$_['text_keyword']      = 'Cuvinte cheie';
+$_['text_keyword']      = 'Cuvinte-cheie';
 $_['text_category']     = 'Toate categoriile';
 $_['text_sub_category'] = 'Caută în subcategorii';
 $_['text_empty']        = 'Nu există niciun produs care să corespundă criteriilor dvs. de căutare.';

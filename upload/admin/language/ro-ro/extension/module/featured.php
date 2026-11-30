@@ -13,7 +13,7 @@ $_['entry_product']    = 'Produse';
 $_['entry_limit']      = 'Limită';
 $_['entry_width']      = 'Lățime';
 $_['entry_height']     = 'Înălțime';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Help
 $_['help_product']     = '(Completare automată)';

@@ -21,7 +21,7 @@ $_['text_activity_return_guest']   = '%s a trimis o cerere de returnare produs(e
 $_['text_activity_order_account']  = '<a href="customer_id=%d">%s</a> a creat o <a href="order_id=%d">nouă comandă</a>.';
 $_['text_activity_order_guest']    = '%s a creat o <a href="order_id=%d">nouă comandă</a>.';
 $_['text_activity_affiliate_add']  = '<a href="customer_id=%d">%s</a> s-a înregistrat ca afiliat.';
-$_['text_activity_affiliate_edit'] = '<a href="customer_id=%d">%s</a> ș-a actualizat detaliile de afiliat.';
+$_['text_activity_affiliate_edit'] = '<a href="customer_id=%d">%s</a> și-a actualizat detaliile de afiliat.';
 $_['text_activity_transaction']    = '<a href="customer_id=%d">%s</a> a primit comision de la o nouă <a href="order_id=%d">comandă</a>.';
 
 // Column
@@ -35,8 +35,8 @@ $_['entry_customer']               = 'Client';
 $_['entry_ip']                     = 'IP';
 $_['entry_date_start']             = 'Data Începerii';
 $_['entry_date_end']               = 'Data Încheierii';
-$_['entry_status']                 = 'Status';
-$_['entry_sort_order']             = 'Ordine Sortare';
+$_['entry_status']                 = 'Stare';
+$_['entry_sort_order']             = 'Ordine de sortare';
 
 // Error
 $_['error_permission']             = 'Avertizare: Nu ai permisiunea de a modifica raportul Activitate clienți!';

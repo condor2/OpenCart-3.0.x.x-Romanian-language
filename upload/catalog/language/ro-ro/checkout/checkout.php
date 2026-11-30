@@ -31,7 +31,7 @@ $_['text_payment_method']            = 'Vă rugăm să selectați metoda de plat
 $_['text_comments']                  = 'Adăugați comentarii la comanda dvs.';
 $_['text_recurring_item']            = 'Produs abonament';
 $_['text_payment_recurring']         = 'Abonament';
-$_['text_trial_description']         = '%s la fiecare %d %s(i) pentru %d plăți apoi';
+$_['text_trial_description']         = '%s la fiecare %d %s(i) pentru %d plăți, apoi';
 $_['text_payment_description']       = '%s la fiecare %d %s(i) pentru %d plăți';
 $_['text_payment_cancel']            = '%s la fiecare %d %s(i) până la anulare';
 $_['text_day']                       = 'zi';
@@ -48,7 +48,7 @@ $_['column_price']                   = 'Preț unitar';
 $_['column_total']                   = 'Total';
 
 // Entry
-$_['entry_email_address']            = 'Adresa de email';
+$_['entry_email_address']            = 'Adresa de e-mail';
 $_['entry_email']                    = 'E-mail';
 $_['entry_password']                 = 'Parola';
 $_['entry_confirm']                  = 'Confirmă parola';
@@ -56,22 +56,22 @@ $_['entry_firstname']                = 'Prenume';
 $_['entry_lastname']                 = 'Nume';
 $_['entry_telephone']                = 'Telefon';
 $_['entry_address']                  = 'Alege adresa';
-$_['entry_company']                  = 'Denumire Firmă';
+$_['entry_company']                  = 'Denumire firmă';
 $_['entry_customer_group']           = 'Grupul de clienți';
 $_['entry_address_1']                = 'Adresa 1';
 $_['entry_address_2']                = 'Adresa 2';
-$_['entry_postcode']                 = 'Cod Poștal';
+$_['entry_postcode']                 = 'Cod poștal';
 $_['entry_city']                     = 'Oraș';
-$_['entry_country']                  = 'Țara';
+$_['entry_country']                  = 'Țară';
 $_['entry_zone']                     = 'Regiune / Județ';
-$_['entry_newsletter']               = 'Doresc să mă abonez  la newsletter-ul %s.';
+$_['entry_newsletter']               = 'Doresc să mă abonez la newsletterul %s.';
 $_['entry_shipping']                 = 'Adresele mele de livrare și de facturare sunt aceleași.';
 
 // Error
 $_['error_warning']                  = 'A apărut o problemă în procesarea comenzii! Dacă problema persistă, încercați să selectați o altă metodă de plată sau puteți contacta proprietarul magazinului făcând <a href="%s">clic aici</a>.';
-$_['error_login']                    = 'Avertizare: Nu există potrivire pentru adresa de e-mail și/sau parola.';
-$_['error_attempts']                 = 'Avertizare: Contul dvs. a depășit numărul permis de încercări de autentificare. Vă rugăm să încercați din nou peste 1 oră.';
-$_['error_approved']                 = 'Avertizare: Contul tău necesită aprobare înainte de a te autentifica.';
+$_['error_login']                    = 'Avertizare: Adresa de e-mail și/sau parola nu sunt corecte.';
+$_['error_attempts']                 = 'Avertizare: Contul dvs. a depășit numărul permis de încercări de autentificare. Vă rugăm să încercați din nou peste o oră.';
+$_['error_approved']                 = 'Avertizare: Contul dvs. trebuie aprobat înainte de a vă putea autentifica.';
 $_['error_exists']                   = 'Avertizare: Pe această adresă de e-mail există deja un cont!';
 $_['error_firstname']                = 'Prenumele trebuie să aibă între 1 și 32 de caractere!';
 $_['error_lastname']                 = 'Numele trebuie să aibă între 1 și 32 de caractere!';
@@ -87,7 +87,7 @@ $_['error_zone']                     = 'Selectați un județ!';
 $_['error_agree']                    = 'Avertizare: Trebuie să fiți de acord cu %s!';
 $_['error_address']                  = 'Avertizare: Trebuie să selectați adresa!';
 $_['error_shipping']                 = 'Avertizare: Metoda de livrare este obligatorie!';
-$_['error_no_shipping']              = 'Avertizare: Nu sunt disponibile metode de livrarea. Vă rugăm să ne <a href="%s">contactați</a> pentru asistență!';
+$_['error_no_shipping']              = 'Avertizare: Nu sunt disponibile metode de livrare. Vă rugăm să ne <a href="%s">contactați</a> pentru asistență!';
 $_['error_payment']                  = 'Avertizare: Metoda de plată este obligatorie!';
 $_['error_no_payment']               = 'Avertizare: Nu sunt disponibile metode de plată. Vă rugăm să ne <a href="%s">contactați</a> pentru asistență!';
 $_['error_custom_field']             = '%s este obligatoriu!';

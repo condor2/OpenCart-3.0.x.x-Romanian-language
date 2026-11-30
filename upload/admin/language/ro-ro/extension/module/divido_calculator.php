@@ -8,7 +8,7 @@ $_['text_success']     = 'Success: You have modified Divido Product Page Calcula
 $_['text_edit']        = 'Edit Divido Product Page Calculator';
 
 // Entry
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Warning: You do not have permission to modify module Divido Product Page Calculator!';

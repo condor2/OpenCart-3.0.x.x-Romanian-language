@@ -3,7 +3,7 @@
 $_['heading_title']      = 'Puncte de recompensă';
 
 // Column
-$_['column_date_added']  = 'Data Adăugării';
+$_['column_date_added']  = 'Data adăugării';
 $_['column_description'] = 'Descriere';
 $_['column_points']      = 'Puncte';
 

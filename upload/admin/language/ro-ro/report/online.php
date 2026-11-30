@@ -14,14 +14,14 @@ $_['column_ip']         = 'IP';
 $_['column_customer']   = 'Client';
 $_['column_url']        = 'Ultima pagină vizitată';
 $_['column_referer']    = 'Sursă';
-$_['column_date_added'] = 'Ultimul click';
+$_['column_date_added'] = 'Ultimul clic';
 $_['column_action']     = 'Acțiune';
 
 // Entry
 $_['entry_ip']          = 'IP';
 $_['entry_customer']    = 'Client';
-$_['entry_status']      = 'Status';
-$_['entry_sort_order']  = 'Ordine Sortare';
+$_['entry_status']      = 'Stare';
+$_['entry_sort_order']  = 'Ordine de sortare';
 
 // Error
-$_['error_permission']  = 'Avertizare: Nu ai permisiunea de modifica raportul clienților online!';
+$_['error_permission']  = 'Avertizare: Nu ai permisiunea de a modifica raportul clienților online!';

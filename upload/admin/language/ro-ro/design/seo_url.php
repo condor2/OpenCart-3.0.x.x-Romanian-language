@@ -24,7 +24,7 @@ $_['entry_store']          = 'Magazin';
 $_['entry_language']       = 'Limbă';
 
 // Help
-$_['help_keyword']         = 'Asigură-te că utilizezi numai caractere din a-z sau 0-9 și - sau _ pentru spații. Lasă necompletat dacă dorești doar să elimini perimetrul.';
+$_['help_keyword']         = 'Asigură-te că utilizezi numai litere de la a la z, cifre de la 0 la 9 și caracterele - sau _ în locul spațiilor. Lasă câmpul necompletat dacă dorești doar să elimini parametrul.';
 $_['help_query']           = 'Interogarea URL care urmează să fie înlocuită.';
 
 // Error

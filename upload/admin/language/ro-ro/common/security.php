@@ -4,7 +4,7 @@ $_['heading_title']    = 'Notificare importantă de securitate!';
 
 // Text
 $_['text_success']     = 'Succes: Ai modificat directorul Storage!';
-$_['text_security']    = 'Este foarte important să muți directorul Storage în afara directorului web (ex: public_html, www sau htdocs).';
+$_['text_security']    = 'Este foarte important să muți directorul Storage în afara directorului web (de exemplu, public_html, www sau htdocs).';
 $_['text_choose']      = 'Alege cum să muți directorul Storage';
 $_['text_automatic']   = 'Mutare automată';
 $_['text_manual']      = 'Mutare manuală';
@@ -25,4 +25,4 @@ $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica directorul
 $_['error_path']       = 'Avertizare: Calea este invalidă!';
 $_['error_directory']  = 'Avertizare: Directorul este invalid!';
 $_['error_exists']     = 'Avertizare: Directorul există deja!';
-$_['error_writable']   = 'Avertizare: Fișierul config.php și admin/config.php trebuie să aibă permisiune de scriere!';
+$_['error_writable']   = 'Avertizare: Fișierele config.php și admin/config.php trebuie să aibă permisiuni de scriere!';

@@ -9,10 +9,10 @@ $_['text_edit']        = 'Editare modul Carusel';
 
 // Entry
 $_['entry_name']       = 'Nume Modul';
-$_['entry_banner']     = 'Baner';
+$_['entry_banner']     = 'Banner';
 $_['entry_width']      = 'Lățime';
 $_['entry_height']     = 'Înălțime';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica Carusel!';

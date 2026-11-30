@@ -37,7 +37,7 @@ $_['text_yes']			 	 			= 'Yes';
 $_['text_no']			 	 			= 'No';
 
 // Entry
-$_['entry_status']     					= 'Status';
+$_['entry_status']     					= 'Stare';
 $_['entry_product_page_status']     	= 'Product Page Status';
 $_['entry_cart_page_status']     		= 'Cart Page Status';
 $_['entry_insert_tag']     				= 'Insert Tag';

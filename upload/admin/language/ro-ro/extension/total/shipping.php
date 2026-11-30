@@ -9,8 +9,8 @@ $_['text_edit']        = 'Editare Livrare';
 
 // Entry
 $_['entry_estimator']  = 'Estimator Livrare';
-$_['entry_status']     = 'Status';
-$_['entry_sort_order'] = 'Ordine Sortare';
+$_['entry_status']     = 'Stare';
+$_['entry_sort_order'] = 'Ordine de sortare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica extensia Livrare!';

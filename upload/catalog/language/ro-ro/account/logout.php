@@ -3,6 +3,6 @@
 $_['heading_title'] = 'Deconectare cont';
 
 // Text
-$_['text_message']  = '<p>Ați fost deconectat din contul dvs. Puteți părăsi calculatorul în siguranță.</p><p>Coșul dvs. de cumpărături a fost salvat, produsele din coș vor fi restaurate de fiecare dată când vă autentificați din nou în contul dvs.</p>';
+$_['text_message']  = '<p>V-ați deconectat din contul dvs. Puteți părăsi calculatorul în siguranță.</p><p>Coșul dvs. de cumpărături a fost salvat. Produsele din coș vor fi restaurate de fiecare dată când vă autentificați din nou în contul dvs.</p>';
 $_['text_account']  = 'Cont';
 $_['text_logout']   = 'Deconectare';

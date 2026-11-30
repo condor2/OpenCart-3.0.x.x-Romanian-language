@@ -7,7 +7,7 @@ $_['text_success']     = 'Succes: Ai modificat extensiile captcha!';
 
 // Column
 $_['column_name']      = 'Nume extensie Captcha';
-$_['column_status']    = 'Status';
+$_['column_status']    = 'Stare';
 $_['column_action']    = 'Acțiune';
 
 // Error

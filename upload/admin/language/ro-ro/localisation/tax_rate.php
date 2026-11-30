@@ -28,6 +28,6 @@ $_['entry_geo_zone']       = 'Zona Geografică';
 
 // Error
 $_['error_permission']     = 'Avertizare: Nu ai permisiunea de a modifica cotele taxelor!';
-$_['error_tax_rule']       = 'Avertizare: Această cotă de taxe nu poate fi ștearsă deoarece în prezent este atribuită la %s clase de taxe!';
+$_['error_tax_rule']       = 'Avertizare: Această cotă de taxe nu poate fi ștearsă deoarece în prezent este atribuită unui număr de %s clase de taxe!';
 $_['error_name']           = 'Numele taxei trebuie să aibă între 3 și 32 de caractere!';
 $_['error_rate']           = 'Cota taxei este obligatorie!';

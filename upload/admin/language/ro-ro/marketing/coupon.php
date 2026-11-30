@@ -17,7 +17,7 @@ $_['column_code']         = 'Cod';
 $_['column_discount']     = 'Reducere';
 $_['column_date_start']   = 'Date începerii';
 $_['column_date_end']     = 'Date încheierii';
-$_['column_status']       = 'Status';
+$_['column_status']       = 'Stare';
 $_['column_order_id']     = 'ID comandă';
 $_['column_customer']     = 'Client';
 $_['column_amount']       = 'Sumă';
@@ -38,7 +38,7 @@ $_['entry_date_start']    = 'Data Începerii';
 $_['entry_date_end']      = 'Data Încheierii';
 $_['entry_uses_total']    = 'Utilizări per cupon';
 $_['entry_uses_customer'] = 'Utilizări per client';
-$_['entry_status']        = 'Status';
+$_['entry_status']        = 'Stare';
 
 // Help
 $_['help_code']           = 'Codul introdus de client pentru a obține reducerea.';
@@ -47,8 +47,8 @@ $_['help_logged']         = 'Clientul trebuie să fie autentificat pentru a util
 $_['help_total']          = 'Suma totală care trebuie atinsă înainte de a se activa cuponul.';
 $_['help_category']       = 'Alege toate produsele din categoria selectată.';
 $_['help_product']        = 'Alege produsele specifice cărora li se va aplica cuponul. Nu selecta produse pentru a aplica cuponul întregului coș.';
-$_['help_uses_total']     = 'Numărul maxim pentru care cuponul poate fi folosit de orice client. Lasă necompletat pentru nelimitat';
-$_['help_uses_customer']  = 'Numărul maxim pentru care cuponul poate fi folosit de un singur client. Lasă necompletat pentru nelimitat';
+$_['help_uses_total']     = 'Numărul maxim de utilizări ale cuponului de către toți clienții. Lasă câmpul necompletat pentru un număr nelimitat de utilizări.';
+$_['help_uses_customer']  = 'Numărul maxim de utilizări ale cuponului de către un singur client. Lasă câmpul necompletat pentru un număr nelimitat de utilizări.';
 
 // Error
 $_['error_permission']    = 'Avertizare: Nu ai permisiunea de a modifica cupoanele!';

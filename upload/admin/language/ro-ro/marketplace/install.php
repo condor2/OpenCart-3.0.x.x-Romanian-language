@@ -8,7 +8,7 @@ $_['text_remove']      = 'Se șterg fișierele temporare!';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica extensiile!';
-$_['error_install']    = 'Instalarea unei extensiei este în curs, așteaptă câteva secunde înainte de a instala o altă extensie!';
+$_['error_install']    = 'Instalarea unei extensii este în curs. Așteaptă câteva secunde înainte de a instala o altă extensie!';
 $_['error_unzip']      = 'Fișierul zip nu a putut fi deschis!';
 $_['error_file']       = 'Fișierul de instalare nu a putut fi găsit!';
 $_['error_directory']  = 'Directorul de instalare nu a putut fi găsit!';

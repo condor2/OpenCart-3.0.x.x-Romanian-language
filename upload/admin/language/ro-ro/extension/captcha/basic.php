@@ -8,7 +8,7 @@ $_['text_success']     = 'Succes: Ai modificat extensia Basic Captcha!';
 $_['text_edit']        = 'Editare Basic Captcha';
 
 // Entry
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica extensia Basic Captcha!';

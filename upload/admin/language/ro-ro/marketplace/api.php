@@ -4,7 +4,7 @@ $_['heading_title']    = 'API Magazin extensii';
 
 // Text
 $_['text_success']     = 'Succes: Ai modificat informațiile API!';
-$_['text_signup']      = 'Trebuie sa introduci datele de conectare la API-ul opencart pe care le poți obține de <a href="https://www.opencart.com/index.php?route=account/store" target="_blank" class="alert-link">aici</a>.';
+$_['text_signup']      = 'Trebuie să introduci datele de conectare la API-ul OpenCart, pe care le poți obține de <a href="https://www.opencart.com/index.php?route=account/store" target="_blank" class="alert-link">aici</a>.';
 
 // Entry
 $_['entry_username']   = 'Nume de utilizator';

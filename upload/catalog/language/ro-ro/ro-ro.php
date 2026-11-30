@@ -3,9 +3,9 @@
 $_['code']                  = 'ro';
 $_['direction']             = 'ltr';
 $_['date_format_short']     = 'd.m.Y';
-$_['date_format_long']      = 'l dS F Y';
-$_['time_format']           = 'h:i:s A';
-$_['datetime_format']       = 'd/m/Y H:i:s';
+$_['date_format_long']      = 'l, j F Y';
+$_['time_format']           = 'H:i:s';
+$_['datetime_format']       = 'd.m.Y H:i:s';
 $_['decimal_point']         = ',';
 $_['thousand_point']        = '.';
 
@@ -14,9 +14,9 @@ $_['text_home']             = '<i class="fa fa-home"></i>';
 $_['text_yes']              = 'Da';
 $_['text_no']               = 'Nu';
 $_['text_none']             = ' --- Nimic --- ';
-$_['text_select']           = ' --- Selectează --- ';
+$_['text_select']           = ' --- Selectați --- ';
 $_['text_all_zones']        = 'Toate zonele';
-$_['text_pagination']       = 'Se afișează de la %d până la %d din %d (%d Pagini)';
+$_['text_pagination']       = 'Se afișează de la %d până la %d din %d (%d pagini)';
 $_['text_loading']          = 'Se încarcă...';
 $_['text_no_results']       = 'Fără rezultate!';
 $_['text_just_now']         = 'chiar acum';
@@ -35,25 +35,25 @@ $_['text_year_ago']         = '%s an în urmă';
 $_['text_years_ago']        = '%s ani în urmă';
 
 // Buttons
-$_['button_address_add']    = 'Adaugă Adresă';
+$_['button_address_add']    = 'Adaugă adresă';
 $_['button_back']           = 'Înapoi';
 $_['button_continue']       = 'Continuă';
-$_['button_cart']           = 'Adaugă în Coș';
+$_['button_cart']           = 'Adaugă în coș';
 $_['button_cancel']         = 'Anulează';
-$_['button_compare']        = 'Compară acest Produs';
-$_['button_wishlist']       = 'Adaugă la Favorite';
+$_['button_compare']        = 'Compară acest produs';
+$_['button_wishlist']       = 'Adaugă la favorite';
 $_['button_checkout']       = 'Finalizare comandă';
-$_['button_remove_coupon']  = 'Șterge Cuponul';
+$_['button_remove_coupon']  = 'Șterge cuponul';
 $_['button_confirm']        = 'Trimite comanda';
-$_['button_coupon']         = 'Aplică Cuponul';
+$_['button_coupon']         = 'Aplică cuponul';
 $_['button_delete']         = 'Șterge';
 $_['button_download']       = 'Descarcă';
 $_['button_edit']           = 'Editează';
 $_['button_filter']         = 'Filtrează';
-$_['button_new_address']    = 'Adresă Nouă';
-$_['button_change_address'] = 'Schimbă Adresa';
+$_['button_new_address']    = 'Adresă nouă';
+$_['button_change_address'] = 'Schimbă adresa';
 $_['button_reviews']        = 'Opinii';
-$_['button_write']          = 'Scrie-ți opinia';
+$_['button_write']          = 'Scrie o opinie';
 $_['button_login']          = 'Autentificare';
 $_['button_update']         = 'Actualizează';
 $_['button_remove']         = 'Șterge';
@@ -68,10 +68,10 @@ $_['button_view']           = 'Vezi';
 $_['button_voucher']        = 'Aplică voucher';
 $_['button_upload']         = 'Încarcă un fișier';
 $_['button_reward']         = 'Aplică puncte de recompensă';
-$_['button_quote']          = 'Obține cotații';
+$_['button_quote']          = 'Estimează costul livrării';
 $_['button_list']           = 'Listă';
 $_['button_grid']           = 'Grilă';
-$_['button_map']            = 'Vezi Harta google';
+$_['button_map']            = 'Vezi harta Google';
 
 // Error
 $_['error_exception']       = 'Cod de eroare (%s): %s în %s la linia %s';
@@ -83,7 +83,7 @@ $_['error_upload_6']        = 'Avertizare: Lipsește un director temporar!';
 $_['error_upload_7']        = 'Avertizare: Nu s-a putut scrie fișierul pe disc!';
 $_['error_upload_8']        = 'Avertizare: Încărcarea fișierului a fost oprită de extensie!';
 $_['error_upload_999']      = 'Avertizare: Niciun cod de eroare disponibil!';
-$_['error_curl']            = 'CURL: Cod de eroare(%s): %s';
+$_['error_curl']            = 'CURL: Cod de eroare (%s): %s';
 
 /* When doing translations only include the matching language code */
 

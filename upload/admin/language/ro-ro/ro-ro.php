@@ -3,9 +3,9 @@
 $_['code']                          = 'ro';
 $_['direction']                     = 'ltr';
 $_['date_format_short']             = 'd.m.Y';
-$_['date_format_long']              = 'l dS F Y';
-$_['time_format']                   = 'h:i:s A';
-$_['datetime_format']               = 'H:i:s d.m.Y ';
+$_['date_format_long']              = 'l, j F Y';
+$_['time_format']                   = 'H:i:s';
+$_['datetime_format']               = 'd.m.Y H:i:s';
 $_['decimal_point']                 = ',';
 $_['thousand_point']                = '.';
 
@@ -21,7 +21,7 @@ $_['text_unselect_all']             = 'Deselectează tot';
 $_['text_all_zones']                = 'Toate zonele';
 $_['text_default']                  = ' <b>(Implicit)</b>';
 $_['text_close']                    = 'Închide';
-$_['text_pagination']               = 'Se afișează de la %d până la %d din %d (%d Pagini)';
+$_['text_pagination']               = 'Se afișează de la %d până la %d din %d (%d pagini)';
 $_['text_loading']                  = 'Se încarcă...';
 $_['text_no_results']               = 'Fără rezultate!';
 $_['text_confirm']                  = 'Ești sigur?';
@@ -55,7 +55,7 @@ $_['button_disable']                = 'Dezactivează';
 $_['button_filter']                 = 'Filtrează';
 $_['button_send']                   = 'Trimite';
 $_['button_edit']                   = 'Editează';
-$_['button_copy']                   = 'Copie';
+$_['button_copy']                   = 'Copiază';
 $_['button_back']                   = 'Înapoi';
 $_['button_remove']                 = 'Elimină';
 $_['button_refresh']                = 'Reîmprospătează';
@@ -69,7 +69,7 @@ $_['button_invoice_print']          = 'Tipărește factura';
 $_['button_shipping_print']         = 'Tipărește nota de livrare';
 $_['button_address_add']            = 'Adaugă adresă';
 $_['button_attribute_add']          = 'Adaugă atribut';
-$_['button_banner_add']             = 'Adaugă baner';
+$_['button_banner_add']             = 'Adaugă Banner';
 $_['button_custom_field_value_add'] = 'Adaugă câmp personalizat';
 $_['button_product_add']            = 'Adaugă produs';
 $_['button_filter_add']             = 'Adaugă filtru';
@@ -160,7 +160,7 @@ $_['tab_google']                    = 'Google';
 $_['tab_report']                    = 'Raport';
 
 // Error
-$_['error_exception']               = 'Cod de eroare(%s): %s în %s la linia %s';
+$_['error_exception']               = 'Cod de eroare (%s): %s în %s la linia %s';
 $_['error_upload_1']                = 'Avertizare: Fișierul încărcat depășește directiva upload_max_filesize din php.ini!';
 $_['error_upload_2']                = 'Avertizare: Fișierul încărcat depășește directiva MAX_FILE_SIZE specificată în formularul HTML!';
 $_['error_upload_3']                = 'Avertizare: The uploaded file was only partially uploaded!';
@@ -170,7 +170,7 @@ $_['error_upload_7']                = 'Avertizare: Nu s-a putut scrie fișierul 
 $_['error_upload_8']                = 'Avertizare: File upload stopped by extension!';
 $_['error_upload_999']              = 'Avertizare: Nu este disponibil niciun cod de eroare!';
 $_['error_upload_size']             = 'Avertizare: The uploaded file exceeds the %s mb max file size!';
-$_['error_curl']                    = 'CURL: Cod de eroare(%s): %s';
+$_['error_curl']                    = 'CURL: Cod de eroare (%s): %s';
 
 /* When doing translations only include the matching language code */
 

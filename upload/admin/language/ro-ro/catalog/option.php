@@ -23,7 +23,7 @@ $_['text_value']         = 'Valori Opțiune';
 
 // Column
 $_['column_name']        = 'Nume Opțiune';
-$_['column_sort_order']  = 'Ordine Sortare';
+$_['column_sort_order']  = 'Ordine de sortare';
 $_['column_action']      = 'Acțiune';
 
 // Entry
@@ -31,7 +31,7 @@ $_['entry_name']         = 'Nume Opțiune';
 $_['entry_type']         = 'Tip';
 $_['entry_option_value'] = 'Nume valoare opțiune';
 $_['entry_image']        = 'Imagine';
-$_['entry_sort_order']   = 'Ordine sortare';
+$_['entry_sort_order']   = 'Ordine de sortare';
 
 // Error
 $_['error_warning']      = 'Avertizare: Verifică formularul pentru erori';
@@ -39,4 +39,4 @@ $_['error_permission']   = 'Avertizare: Nu ai permisiunea de a modifica opțiuni
 $_['error_name']         = 'Numele opțiunii trebuie să aibă între 1 și 128 de caractere!';
 $_['error_type']         = 'Avertizare: Valorile opțiunii sunt obligatorii!';
 $_['error_option_value'] = 'Numele valorii opțiunii trebuie să aibă între 1 și 128 de caractere!';
-$_['error_product']      = 'Avertizare: Această opțiune nu poate fi ștearsă deoarece este atribuită în prezent la %s produse!';
+$_['error_product']      = 'Avertizare: Această opțiune nu poate fi ștearsă deoarece este atribuită în prezent unui număr de %s produse!';

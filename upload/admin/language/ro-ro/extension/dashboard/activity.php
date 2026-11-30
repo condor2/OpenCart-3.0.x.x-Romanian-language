@@ -24,8 +24,8 @@ $_['text_activity_affiliate_edit'] = '<a href="customer_id=%d">%s</a> și-a actu
 $_['text_activity_transaction']    = '<a href="customer_id=%d">%s</a> a primit comision de la o nouă <a href="order_id=%d">comandă</a>.';
 
 // Entry
-$_['entry_status']                 = 'Status';
-$_['entry_sort_order']             = 'Ordine Sortare';
+$_['entry_status']                 = 'Stare';
+$_['entry_sort_order']             = 'Ordine de sortare';
 $_['entry_width']                  = 'Lățime';
 
 // Error

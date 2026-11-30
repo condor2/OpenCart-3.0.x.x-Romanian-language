@@ -7,7 +7,7 @@ $_['text_success']     = 'Succes: Ai modificat extensiile de analiză!';
 
 // Column
 $_['column_name']      = 'Nume';
-$_['column_status']    = 'Status';
+$_['column_status']    = 'Stare';
 $_['column_action']    = 'Acțiune';
 
 // Error

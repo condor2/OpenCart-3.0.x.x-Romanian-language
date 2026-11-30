@@ -9,8 +9,8 @@ $_['text_edit']        = 'Editare livrare Ridică din magazin';
 
 // Entry
 $_['entry_geo_zone']   = 'Zona Geografică';
-$_['entry_status']     = 'Status';
-$_['entry_sort_order'] = 'Ordine Sortare';
+$_['entry_status']     = 'Stare';
+$_['entry_sort_order'] = 'Ordine de sortare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica livrarea Ridică din magazin!';

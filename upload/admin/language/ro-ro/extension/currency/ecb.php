@@ -14,7 +14,7 @@ $_['text_edit']       .= 'Când este activat, poate fi selectat ca motor de actu
 // Entry
 $_['entry_ip']         = 'Adresă IP server';
 $_['entry_cron']       = 'Comandă CRON';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Help
 $_['help_ip']          = 'Adresa IP opțională pentru serverul care rulează o operațiune CRON pentru actualizarea cursurilor valutare.';
@@ -22,5 +22,5 @@ $_['help_cron']        = 'Utilizează această comandă atunci când configurezi
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica convertorul valutar ECB!';
-$_['error_euro']       = 'Această extensie necesită ca Euro să fie disponibil ca monedă.!';
+$_['error_euro']       = 'Această extensie necesită ca euro să fie disponibil ca monedă!';
 $_['error_ip']         = 'Adresă IP invalidă!';

@@ -1,10 +1,10 @@
 <?php
 // Heading
-$_['heading_title']        = 'Estimați taxele și Costul livrării';
+$_['heading_title']        = 'Estimați taxele și costul livrării';
 
 // Text
-$_['text_success']         = 'Success: Estimarea dvs. de livrare a fost aplicată!';
-$_['text_shipping']        = 'Introduceți destinația pentru a obține o estimare de livrare.';
+$_['text_success']         = 'Succes: Estimarea costului de livrare a fost aplicată!';
+$_['text_shipping']        = 'Introduceți destinația pentru a obține o estimare a costului de livrare.';
 $_['text_shipping_method'] = 'Vă rugăm să selectați metoda de livrare preferată pentru această comandă.';
 
 // Entry

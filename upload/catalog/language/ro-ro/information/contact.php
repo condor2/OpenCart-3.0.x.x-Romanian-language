@@ -14,7 +14,7 @@ $_['text_message']   = '<p>Mesajul dvs. a fost trimis cu succes către administr
 
 // Entry
 $_['entry_name']     = 'Nume';
-$_['entry_email']    = 'E-Mail';
+$_['entry_email']    = 'E-mail';
 $_['entry_enquiry']  = 'Mesaj';
 
 // Email

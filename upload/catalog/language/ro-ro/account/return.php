@@ -10,12 +10,12 @@ $_['text_description']   = 'Completați formularul de mai jos pentru a solicita 
 $_['text_order']         = 'Informații comandă';
 $_['text_product']       = 'Informații produs';
 $_['text_reason']        = 'Motivul returnării';
-$_['text_message']       = '<p>Vă mulțumim că ați trimis solicitarea de returnare. Solicitarea dvs. a fost trimisă către departamentul nostru pentru procesare.</p><p> Veți fi notificat prin e-mail cu privire la statusul cererii de returnare.</p>';
+$_['text_message']       = '<p>Vă mulțumim că ați trimis solicitarea de returnare. Solicitarea dvs. a fost trimisă către departamentul nostru pentru procesare.</p><p> Veți primi o notificare prin e-mail cu privire la statusul cererii de returnare.</p>';
 $_['text_return_id']     = 'ID Returnare:';
-$_['text_order_id']      = 'ID Comandă:';
+$_['text_order_id']      = 'ID comandă:';
 $_['text_date_ordered']  = 'Data Comenzii:';
 $_['text_status']        = 'Status:';
-$_['text_date_added']    = 'Data Adăugării:';
+$_['text_date_added']    = 'Data adăugării:';
 $_['text_comment']       = 'Comentarii returnare';
 $_['text_history']       = 'Istoric returnare';
 $_['text_empty']         = 'Nu ați făcut nicio returnare anterioară!';
@@ -23,9 +23,9 @@ $_['text_agree']         = 'Am citit și sunt de acord cu <a href="%s" class="ag
 
 // Column
 $_['column_return_id']   = 'ID Returnare';
-$_['column_order_id']    = 'ID Comandă';
-$_['column_status']      = 'Status';
-$_['column_date_added']  = 'Data Adăugării';
+$_['column_order_id']    = 'ID comandă';
+$_['column_status']      = 'Stare';
+$_['column_date_added']  = 'Data adăugării';
 $_['column_customer']    = 'Client';
 $_['column_product']     = 'Nume produs';
 $_['column_model']       = 'Model';
@@ -37,11 +37,11 @@ $_['column_reason']      = 'Motiv';
 $_['column_action']      = 'Acțiune';
 
 // Entry
-$_['entry_order_id']     = 'ID Comandă';
+$_['entry_order_id']     = 'ID comandă';
 $_['entry_date_ordered'] = 'Dată comandă';
 $_['entry_firstname']    = 'Prenume';
 $_['entry_lastname']     = 'Nume';
-$_['entry_email']        = 'E-Mail';
+$_['entry_email']        = 'E-mail';
 $_['entry_telephone']    = 'Telefon';
 $_['entry_product']      = 'Nume produs';
 $_['entry_model']        = 'Cod produs';

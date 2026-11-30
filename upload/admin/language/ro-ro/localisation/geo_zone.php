@@ -17,7 +17,7 @@ $_['column_action']      = 'Acțiune';
 // Entry
 $_['entry_name']         = 'Nume Zonă Geografică';
 $_['entry_description']  = 'Descriere';
-$_['entry_country']      = 'Țara';
+$_['entry_country']      = 'Țară';
 $_['entry_zone']         = 'Zona';
 
 // Error

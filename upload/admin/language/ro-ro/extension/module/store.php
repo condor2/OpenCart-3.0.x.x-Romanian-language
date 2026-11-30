@@ -9,7 +9,7 @@ $_['text_edit']        = 'Editare modul Magazine';
 
 // Entry
 $_['entry_admin']      = 'Vizibil doar pentru adinistratori';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica modulul Magazine!';

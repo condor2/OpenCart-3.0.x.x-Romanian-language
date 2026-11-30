@@ -64,7 +64,7 @@ $_['entry_settle_status']                        = 'Settlement status';
 $_['entry_settle_due_date']                      = 'Settlement due date';
 $_['entry_geo_zone']                             = 'Geo Zone';
 $_['entry_sort_order']                           = 'Sort Order';
-$_['entry_status']                               = 'Status';
+$_['entry_status']                               = 'Stare';
 $_['entry_total']                                = 'Total';
 $_['entry_reverse_authorisation']                = 'Reverse Authorisation:';
 $_['entry_refunded']                             = 'Refunded:';
@@ -84,7 +84,7 @@ $_['column_customer']                            = 'Customer';
 $_['column_total']                               = 'Total';
 $_['column_currency']                            = 'Currency';
 $_['column_settle_status']                       = 'Settle status';
-$_['column_status']                              = 'Status';
+$_['column_status']                              = 'Stare';
 $_['column_type']                                = 'Type';
 $_['column_payment_type']                        = 'Payment type';
 

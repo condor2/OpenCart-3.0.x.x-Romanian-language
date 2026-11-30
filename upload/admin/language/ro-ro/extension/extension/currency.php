@@ -7,7 +7,7 @@ $_['text_success']     = 'Succes: Ai modificat cursurile valutare!';
 
 // Column
 $_['column_name']      = 'Nume Curs valutar';
-$_['column_status']    = 'Status';
+$_['column_status']    = 'Stare';
 $_['column_action']    = 'Acțiune';
 
 // Error

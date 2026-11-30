@@ -9,8 +9,8 @@ $_['text_edit']        = 'Editare panou Total vânzări';
 $_['text_view']        = 'Vezi mai mult...';
 
 // Entry
-$_['entry_status']     = 'Status';
-$_['entry_sort_order'] = 'Ordine Sortare';
+$_['entry_status']     = 'Stare';
+$_['entry_sort_order'] = 'Ordine de sortare';
 $_['entry_width']      = 'Lățime';
 
 // Error

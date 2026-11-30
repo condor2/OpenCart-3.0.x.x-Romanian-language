@@ -9,24 +9,24 @@ $_['text_login']                   = 'Atenție: Trebuie să vă <a href="%s">aut
 $_['text_items']                   = '%s produs(e) - %s';
 $_['text_points']                  = 'Puncte de recompensă: %s';
 $_['text_next']                    = 'Ce ați dori să faceți mai departe?';
-$_['text_next_choice']             = 'Alegeți dacă aveți un cod de reducere sau puncte de recompensă pe care doriți să le utilizați sau doriți să vă estimați costul de livrare.';
+$_['text_next_choice']             = 'Alegeți dacă doriți să utilizați un cod de reducere sau puncte de recompensă ori să estimați costul de livrare.';
 $_['text_empty']                   = 'Coșul de cumpărături este gol!';
 $_['text_day']                     = 'zi';
 $_['text_week']                    = 'săptămână';
 $_['text_semi_month']              = 'jumătate de lună';
 $_['text_month']                   = 'lună';
 $_['text_year']                    = 'an';
-$_['text_trial']                   = '%s la fiecare %s %s pentru %s plăți apoi';
+$_['text_trial']                   = '%s la fiecare %s %s pentru %s plăți, apoi';
 $_['text_recurring']               = '%s la fiecare %s %s';
 $_['text_recurring_item']          = 'Produs';
 $_['text_payment_recurring']       = 'Profil de plată';
-$_['text_trial_description']       = '%s la fiecare %d %s(i) pentru %d plăți apoi';
-$_['text_payment_description']     = '%s la fiecare %d %s(i) pentru plăți';
+$_['text_trial_description']       = '%s la fiecare %d %s(i) pentru %d plăți, apoi';
+$_['text_payment_description']     = '%s la fiecare %d %s(i) pentru %d plăți';
 $_['text_payment_cancel']          = '%s la fiecare %d %s(i) până la anulare';
 
 // Column
 $_['column_image']                 = 'Imagine';
-$_['column_name']                  = 'Nume Produs';
+$_['column_name']                  = 'Nume produs';
 $_['column_model']                 = 'Model';
 $_['column_quantity']              = 'Cantitate';
 $_['column_price']                 = 'Preț unitar';

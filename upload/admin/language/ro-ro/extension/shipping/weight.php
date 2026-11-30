@@ -11,8 +11,8 @@ $_['text_edit']        = 'Editare livrare Bazată pe greutate';
 $_['entry_rate']       = 'Rate';
 $_['entry_tax_class']  = 'Clasa de taxă';
 $_['entry_geo_zone']   = 'Zona Geografică';
-$_['entry_status']     = 'Status';
-$_['entry_sort_order'] = 'Ordine Sortare';
+$_['entry_status']     = 'Stare';
+$_['entry_sort_order'] = 'Ordine de sortare';
 
 // Help
 $_['help_rate']        = 'Exemplu: 5:10.00,7:12.00 Greutate:Cost,Greutate:Cost, etc..';

@@ -7,7 +7,7 @@ $_['text_success']     = 'Succes: Ai modificat locațiile magazinelor!';
 $_['text_list']        = 'Listă Locații Magazine';
 $_['text_add']         = 'Adăugare Locație Magazin';
 $_['text_edit']        = 'Editare Locație Magazin';
-$_['text_geocode']     = 'Codul geografic nu a avut succes din următorul motiv:';
+$_['text_geocode']     = 'Geocodificarea a eșuat din următorul motiv:';
 
 // Column
 $_['column_name']      = 'Nume magazin';
@@ -27,7 +27,7 @@ $_['entry_comment']    = 'Comentariu';
 // Help
 $_['help_geocode']     = 'Introdu manual codul geografic al locației magazinului.';
 $_['help_open']        = 'Completează programul de lucru al magazinului.';
-$_['help_comment']     = 'Acest câmp poate fi folosit pentru afișarea oricăror informații pentru clienți. ex: Magazinul nu aceptă CEC-uri.';
+$_['help_comment']     = 'Acest câmp poate fi folosit pentru afișarea oricăror informații pentru clienți. Ex.: Magazinul nu acceptă cecuri.';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica locațiile magazinelor!';

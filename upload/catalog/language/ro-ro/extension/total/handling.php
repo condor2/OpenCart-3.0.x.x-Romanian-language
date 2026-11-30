@@ -1,3 +1,3 @@
 <?php
 // Text
-$_['text_handling'] = 'Taxă de Manipulare';
+$_['text_handling'] = 'Taxă de manipulare';

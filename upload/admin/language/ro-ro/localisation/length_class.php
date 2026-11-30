@@ -20,11 +20,11 @@ $_['entry_unit']       = 'Unitatea de măsură';
 $_['entry_value']      = 'Valoare';
 
 // Help
-$_['help_value']       = 'Valoarea clasei de lungime implicită în unitatea de măsură curentă. Setează 1 pentru clasa de lungime implicită.';
+$_['help_value']       = 'Valoarea clasei de lungime implicite în unitatea de măsură curentă. Setează 1 pentru clasa de lungime implicită.';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica clasele de lungime!';
 $_['error_title']      = 'Titlul clasei de lungime trebuie să aibă între 3 și 32 de caractere!';
 $_['error_unit']       = 'Unitatea de măsură trebuie să aibă între 1 și 4 caractere!';
-$_['error_default']    = 'Avertizare: Această clasă de lungime nu poate fi ștearsă deoarece în prezent este atribuită ca și clasă de lungime implicită a magazinului!';
-$_['error_product']    = 'Avertizare: Această clasă de lungime nu poate fi ștearsă deoarece în prezent este atribuită la %s produse!';
+$_['error_default']    = 'Avertizare: Această clasă de lungime nu poate fi ștearsă deoarece în prezent este atribuită ca clasă de lungime implicită a magazinului!';
+$_['error_product']    = 'Avertizare: Această clasă de lungime nu poate fi ștearsă deoarece în prezent este atribuită unui număr de %s produse!';

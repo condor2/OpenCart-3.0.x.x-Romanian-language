@@ -16,7 +16,7 @@ $_['column_from']       = 'De la';
 $_['column_to']         = 'Către';
 $_['column_theme']      = 'Temă';
 $_['column_amount']     = 'Sumă';
-$_['column_status']     = 'Status';
+$_['column_status']     = 'Stare';
 $_['column_order_id']   = 'ID Comandă';
 $_['column_customer']   = 'Client';
 $_['column_date_added'] = 'Data Adăugării';
@@ -31,7 +31,7 @@ $_['entry_to_email']    = 'E-mail destinatar';
 $_['entry_theme']       = 'Temă';
 $_['entry_message']     = 'Mesaj';
 $_['entry_amount']      = 'Sumă';
-$_['entry_status']      = 'Status';
+$_['entry_status']      = 'Stare';
 
 // Help
 $_['help_code']         = 'Codul introdus de client pentru a activa voucherul.';

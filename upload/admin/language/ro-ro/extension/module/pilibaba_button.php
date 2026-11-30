@@ -8,7 +8,7 @@ $_['text_success']     = 'Success: You have modified Pilibaba Checkout Button mo
 $_['text_edit']        = 'Edit Pilibaba Checkout Button Module';
 
 // Entry
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Warning: You do not have permission to modify Pilibaba Checkout Button module!';

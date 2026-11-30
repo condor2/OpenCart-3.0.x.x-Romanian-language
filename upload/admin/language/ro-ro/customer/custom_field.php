@@ -29,8 +29,8 @@ $_['text_value']           = 'Valori Câmp personalizat';
 $_['column_name']          = 'Nume Câmp personalizat';
 $_['column_location']      = 'Locație';
 $_['column_type']          = 'Tip';
-$_['column_status']        = 'Status';
-$_['column_sort_order']    = 'Ordine Sortare';
+$_['column_status']        = 'Stare';
+$_['column_sort_order']    = 'Ordine de sortare';
 $_['column_action']        = 'Acțiune';
 
 // Entry
@@ -39,14 +39,14 @@ $_['entry_location']       = 'Locație';
 $_['entry_type']           = 'Tip';
 $_['entry_value']          = 'Valoare';
 $_['entry_validation']     = 'Validare';
-$_['entry_custom_value']   = 'Nume Valoare Câmp personalizat';
+$_['entry_custom_value']   = 'Numele valorii câmpului personalizat';
 $_['entry_customer_group'] = 'Grupul de client';
 $_['entry_required']       = 'Obligatoriu';
-$_['entry_status']         = 'Status';
-$_['entry_sort_order']     = 'Ordine Sortare';
+$_['entry_status']         = 'Stare';
+$_['entry_sort_order']     = 'Ordine de sortare';
 
 // Help
-$_['help_regex']           = 'Folosește regex. Ex: /[a-zA-Z0-9_-]/';
+$_['help_regex']           = 'Folosește regex. Ex.: /[a-zA-Z0-9_-]/';
 $_['help_sort_order']      = 'Folosește minus pentru a număra înapoi de la ultimul câmp din set.';
 
 // Error

@@ -1,18 +1,18 @@
 <?php
 // Heading
-$_['heading_title']    = 'Taxă de Manipulare';
+$_['heading_title']    = 'Taxă de manipulare';
 
 // Text
 $_['text_extension']   = 'Extensii';
-$_['text_success']     = 'Succes: Ai modificat extensia Taxă de Manipulare!';
-$_['text_edit']        = 'Editare Taxă de Manipulare';
+$_['text_success']     = 'Succes: Ai modificat extensia Taxă de manipulare!';
+$_['text_edit']        = 'Editare Taxă de manipulare';
 
 // Entry
 $_['entry_total']      = 'Total Comandă';
 $_['entry_fee']        = 'Comision';
 $_['entry_tax_class']  = 'Clasa de Taxe';
-$_['entry_status']     = 'Status';
-$_['entry_sort_order'] = 'Ordine Sortare';
+$_['entry_status']     = 'Stare';
+$_['entry_sort_order'] = 'Ordine de sortare';
 
 // Help
 $_['help_total']       = 'Totalul pe care comanda trebuie să-l atingă înainte ca această opțiune să devină activă.';

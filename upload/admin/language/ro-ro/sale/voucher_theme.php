@@ -21,4 +21,4 @@ $_['entry_image']       = 'Imagine';
 $_['error_permission']  = 'Avertizare: Nu ai permisiunea de a modifica temele voucherelor!';
 $_['error_name']        = 'Numele temei trebuie să aibă între 3 și 32 de caractere!';
 $_['error_image']       = 'Imaginea este obligatorie!';
-$_['error_voucher']     = 'Avertizare: Această temă nu poate fi ștearsă deoarece este în prezent atribuită la %s vouchere!';
+$_['error_voucher']     = 'Avertizare: Această temă nu poate fi ștearsă deoarece este în prezent atribuită unui număr de %s vouchere!';

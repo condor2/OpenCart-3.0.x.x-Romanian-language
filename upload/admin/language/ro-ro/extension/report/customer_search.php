@@ -24,8 +24,8 @@ $_['entry_date_end']    = 'Data Încheierii';
 $_['entry_keyword']     = 'Cuvinte căutate';
 $_['entry_customer']    = 'Client';
 $_['entry_ip']          = 'IP';
-$_['entry_status']      = 'Status';
-$_['entry_sort_order']  = 'Ordine Sortare';
+$_['entry_status']      = 'Stare';
+$_['entry_sort_order']  = 'Ordine de sortare';
 
 // Error
 $_['error_permission']  = 'Avertizare: Nu ai permisiunea de a modifica raportul Căutări clienți!';

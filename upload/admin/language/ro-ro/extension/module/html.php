@@ -11,7 +11,7 @@ $_['text_edit']         = 'Editare modul Conținut HTML';
 $_['entry_name']        = 'Nume Modul';
 $_['entry_title']       = 'Titlu Frontend';
 $_['entry_description'] = 'Descriere';
-$_['entry_status']      = 'Status';
+$_['entry_status']      = 'Stare';
 
 // Error
 $_['error_permission']  = 'Avertizare: Nu ai permisiunea de a modifica modulul Conținut HTML!';

@@ -12,7 +12,7 @@ $_['entry_name']       = 'Nume Modul';
 $_['entry_limit']      = 'Limită';
 $_['entry_width']      = 'Lățime';
 $_['entry_height']     = 'Înălțime';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Error
 $_['error_permission'] = 'Avertizare: Nu ai permisiunea de a modifica modulul Cele mai vândute!';

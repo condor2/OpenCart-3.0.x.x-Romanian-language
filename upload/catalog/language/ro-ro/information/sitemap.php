@@ -5,7 +5,7 @@ $_['heading_title']    = 'Hartă site';
 // Text
 $_['text_special']     = 'Oferte speciale';
 $_['text_account']     = 'Contul meu';
-$_['text_edit']        = 'Informații cont';
+$_['text_edit']        = 'Informații despre cont';
 $_['text_password']    = 'Parolă';
 $_['text_address']     = 'Adrese';
 $_['text_history']     = 'Istoric comenzi';

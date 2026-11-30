@@ -12,8 +12,8 @@ $_['text_action']       = 'Acțiune';
 
 // Column
 $_['column_code']       = 'Cod Eveniment';
-$_['column_status']     = 'Status';
-$_['column_sort_order'] = 'Ordine sortare';
+$_['column_status']     = 'Stare';
+$_['column_sort_order'] = 'Ordine de sortare';
 $_['column_action']     = 'Acțiune';
 
 // Error

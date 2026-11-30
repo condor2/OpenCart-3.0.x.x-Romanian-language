@@ -15,7 +15,7 @@ $_['text_edit']       .= 'Când este activat, poate fi selectat ca motor de actu
 $_['entry_api']        = 'Cheie de acces API';
 $_['entry_ip']         = 'Adresă IP server';
 $_['entry_cron']       = 'Comandă CRON';
-$_['entry_status']     = 'Status';
+$_['entry_status']     = 'Stare';
 
 // Help
 $_['help_ip']          = 'Adresa IP opțională pentru serverul care rulează o operațiune CRON pentru actualizarea cursurilor valutare.';

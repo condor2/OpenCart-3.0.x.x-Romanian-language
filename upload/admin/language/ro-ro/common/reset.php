@@ -4,7 +4,7 @@ $_['heading_title']  = 'Resetează Parola';
 
 // Text
 $_['text_password']  = 'Introdu noua parolă pe care dorești să o folosești.';
-$_['text_success']   = 'Succes: Parola a fost actualizată cu succes.';
+$_['text_success']   = 'Succes: Parola ta a fost actualizată cu succes.';
 
 // Entry
 $_['entry_password'] = 'Parolă';

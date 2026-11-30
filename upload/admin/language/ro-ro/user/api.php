@@ -11,7 +11,7 @@ $_['text_ip']              = 'Mai jos poți crea o listă de IP-uri care au perm
 
 // Column
 $_['column_username']      = 'Utilizator API';
-$_['column_status']        = 'Status';
+$_['column_status']        = 'Stare';
 $_['column_token']         = 'Token';
 $_['column_ip']            = 'IP';
 $_['column_date_added']    = 'Data Adăugării';
@@ -21,7 +21,7 @@ $_['column_action']        = 'Acțiune';
 // Entry
 $_['entry_username']       = 'Utilizator API';
 $_['entry_key']            = 'Cheie API';
-$_['entry_status']         = 'Status';
+$_['entry_status']         = 'Stare';
 $_['entry_ip']             = 'IP';
 
 // Error
